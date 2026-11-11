@@ -14933,6 +14933,14 @@
 		(uuid "9955ea21-5f53-4f15-b4a5-077c510bcf59")
 	)
 	(segment
+		(start 175.55 98.6)
+		(end 175.55 100.8)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "VBat")
+		(uuid "c479761e-b114-4a10-a65b-a116e656b89d")
+	)
+	(segment
 		(start 200.345 113.96)
 		(end 200.345 116.96)
 		(width 0.2)
@@ -15107,14 +15115,6 @@
 		(layer "F.Cu")
 		(net "Net-(U10-PG)")
 		(uuid "fc533be5-77c6-4558-9378-1c3b3471dd01")
-	)
-	(segment
-		(start 175.55 98.6)
-		(end 175.55 100.8)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "VBat")
-		(uuid "c479761e-b114-4a10-a65b-a116e656b89d")
 	)
 	(zone
 		(net "/Buckboost 3.7V-5V a 3.3V/Vin")

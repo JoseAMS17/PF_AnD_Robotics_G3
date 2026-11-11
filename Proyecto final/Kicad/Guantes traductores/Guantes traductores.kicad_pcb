@@ -22531,18 +22531,6 @@
 		)
 	)
 	(gr_rect
-		(start 97.75 127.25)
-		(end 173 187.25)
-		(stroke
-			(width 0.1)
-			(type default)
-		)
-		(fill no)
-		(locked yes)
-		(layer "Dwgs.User")
-		(uuid "e9d26bb4-56b5-4338-8b93-2764fb4643dd")
-	)
-	(gr_rect
 		(start 106.5 127.25)
 		(end 173 182.75)
 		(radius 1)
