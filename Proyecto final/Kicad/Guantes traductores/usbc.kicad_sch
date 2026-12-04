@@ -1641,6 +1641,387 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "power:+5V"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "+5V"
+				(at 0 3.556 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"+5V\""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "+5V_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "+5V_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:GND"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "GND"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "GND_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "GND_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:PWR_FLAG"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#FLG"
+				(at 0 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "PWR_FLAG"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Special symbol for telling ERC where power comes from"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "flag power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_0"
+				(pin power_out line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(junction
+		(at 100.33 33.02)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "02ce2ce6-5d9e-42ce-8576-68780f7f6913")
+	)
+	(junction
+		(at 88.9 43.18)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "375777ba-e447-46ad-b8f5-f88b32cd1df2")
 	)
 	(junction
 		(at 74.93 33.02)
@@ -1696,6 +2077,12 @@
 		(color 0 0 0 0)
 		(uuid "d5110076-188a-4c6e-a2d1-9a975682ce1c")
 	)
+	(junction
+		(at 35.56 82.55)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d9607534-f0e2-4b01-94d4-3dfd32fc627c")
+	)
 	(no_connect
 		(at 54.61 71.12)
 		(uuid "f2194696-8fdc-44d7-be2e-e8bb02866fc7")
@@ -1706,7 +2093,7 @@
 	)
 	(wire
 		(pts
-			(xy 95.25 33.02) (xy 97.79 33.02)
+			(xy 95.25 33.02) (xy 100.33 33.02)
 		)
 		(stroke
 			(width 0)
@@ -1826,6 +2213,36 @@
 	)
 	(wire
 		(pts
+			(xy 81.28 43.18) (xy 88.9 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3f7ed99c-f55b-4cf3-8643-e277a45beb0f")
+	)
+	(wire
+		(pts
+			(xy 60.96 40.64) (xy 60.96 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "43e211d2-9014-4f8c-aef7-7b9fff603ee6")
+	)
+	(wire
+		(pts
+			(xy 88.9 43.18) (xy 88.9 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "43f162f3-70db-437f-9dbb-b7e450cc92c7")
+	)
+	(wire
+		(pts
 			(xy 81.28 33.02) (xy 81.28 34.29)
 		)
 		(stroke
@@ -1876,6 +2293,16 @@
 	)
 	(wire
 		(pts
+			(xy 95.25 43.18) (xy 88.9 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5365cc7d-3bb7-4734-830b-1a39b06db6ca")
+	)
+	(wire
+		(pts
 			(xy 64.77 48.26) (xy 66.04 48.26)
 		)
 		(stroke
@@ -1916,6 +2343,16 @@
 	)
 	(wire
 		(pts
+			(xy 35.56 82.55) (xy 39.37 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "75cbf265-b826-4483-905e-86179b96fd94")
+	)
+	(wire
+		(pts
 			(xy 66.04 48.26) (xy 66.04 50.8)
 		)
 		(stroke
@@ -1953,6 +2390,16 @@
 			(type default)
 		)
 		(uuid "9571156f-28b0-4495-8c8a-9684169dcb68")
+	)
+	(wire
+		(pts
+			(xy 100.33 29.21) (xy 100.33 33.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "96691142-9990-4839-9cfb-83c7afbeb916")
 	)
 	(wire
 		(pts
@@ -2016,7 +2463,7 @@
 	)
 	(wire
 		(pts
-			(xy 31.75 82.55) (xy 39.37 82.55)
+			(xy 31.75 82.55) (xy 35.56 82.55)
 		)
 		(stroke
 			(width 0)
@@ -2033,6 +2480,16 @@
 			(type default)
 		)
 		(uuid "c67730c6-54ae-4ea0-97c4-fbea04f797c6")
+	)
+	(wire
+		(pts
+			(xy 100.33 33.02) (xy 106.68 33.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cdddb921-bab6-456c-a3b5-c1399d4b038c")
 	)
 	(wire
 		(pts
@@ -2114,17 +2571,6 @@
 		)
 		(uuid "8adb6486-138e-463b-9838-3cd0f97a5a7e")
 	)
-	(hierarchical_label "GND"
-		(shape input)
-		(at 66.04 52.07 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "15882700-4f3a-47ea-bb61-c99e0bf46c95")
-	)
 	(hierarchical_label "USB_D+"
 		(shape bidirectional)
 		(at 102.87 60.96 0)
@@ -2136,50 +2582,6 @@
 		)
 		(uuid "3203af40-4d93-4104-aeb6-ea5d71acfc20")
 	)
-	(hierarchical_label "GND"
-		(shape input)
-		(at 60.96 40.64 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "37e6e920-a9eb-41c7-bddb-50b4468872b1")
-	)
-	(hierarchical_label "GND"
-		(shape input)
-		(at 95.25 43.18 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "49b761ad-efe7-4956-8d0f-b70463705e0f")
-	)
-	(hierarchical_label "GND"
-		(shape input)
-		(at 81.28 43.18 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "90f1a838-8931-4f45-9ed6-4145c5eb2e4b")
-	)
-	(hierarchical_label "GND"
-		(shape input)
-		(at 81.28 69.85 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "a96ca153-16cd-4771-ac73-e720ee9d03d5")
-	)
 	(hierarchical_label "USB_D-"
 		(shape bidirectional)
 		(at 102.87 58.42 0)
@@ -2190,28 +2592,6 @@
 			(justify left)
 		)
 		(uuid "cbd7d602-d38a-4ead-b983-13739a88d44f")
-	)
-	(hierarchical_label "5V"
-		(shape output)
-		(at 97.79 33.02 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "dd10a929-d81b-4394-b618-8af2c02047d1")
-	)
-	(hierarchical_label "GND"
-		(shape input)
-		(at 39.37 82.55 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "fc3a355e-a0ba-4424-a118-76e623ba2300")
 	)
 	(symbol
 		(lib_id "Device:R")
@@ -2287,6 +2667,84 @@
 			(project "Guantes traductores"
 				(path "/00699b90-32f8-49a9-88ac-8ba611fc0511/45e9dd05-dcde-4d63-a0c3-f04048be82d1"
 					(reference "R1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 88.9 44.45 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "10979ec3-6ec7-4cd1-ae3e-eda9f712c406")
+		(property "Reference" "#PWR010"
+			(at 88.9 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 88.9 49.53 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 88.9 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 88.9 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 88.9 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d83d3dff-4247-4dde-9e19-14e29789f992")
+		)
+		(instances
+			(project "Guantes traductores"
+				(path "/00699b90-32f8-49a9-88ac-8ba611fc0511/45e9dd05-dcde-4d63-a0c3-f04048be82d1"
+					(reference "#PWR010")
 					(unit 1)
 				)
 			)
@@ -2456,6 +2914,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 66.04 52.07 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3b5d3ed2-b5a5-4983-8b3a-c7f1d2ace9b1")
+		(property "Reference" "#PWR044"
+			(at 66.04 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 69.85 52.832 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 66.04 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 66.04 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 66.04 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a3013530-7d03-4750-b585-f089685ef27b")
+		)
+		(instances
+			(project "Guantes traductores"
+				(path "/00699b90-32f8-49a9-88ac-8ba611fc0511/45e9dd05-dcde-4d63-a0c3-f04048be82d1"
+					(reference "#PWR044")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 99.06 60.96 90)
 		(unit 1)
@@ -2616,6 +3151,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+5V")
+		(at 106.68 33.02 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5b2d4342-3dad-4c9d-bfb5-1ae1cf40430b")
+		(property "Reference" "#PWR011"
+			(at 106.68 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 106.68 27.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 106.68 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 106.68 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 106.68 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bbae9299-549c-43e2-941a-65387bb4adb9")
+		)
+		(instances
+			(project "Guantes traductores"
+				(path "/00699b90-32f8-49a9-88ac-8ba611fc0511/45e9dd05-dcde-4d63-a0c3-f04048be82d1"
+					(reference "#PWR011")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 99.06 58.42 90)
 		(unit 1)
@@ -2695,6 +3308,239 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 35.56 82.55 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "67e96f74-e29a-45da-a8b0-7b3a48ace131")
+		(property "Reference" "#PWR046"
+			(at 35.56 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 35.56 87.63 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 35.56 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 35.56 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 35.56 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6424332d-e32f-41e3-9073-787bfee67616")
+		)
+		(instances
+			(project "Guantes traductores"
+				(path "/00699b90-32f8-49a9-88ac-8ba611fc0511/45e9dd05-dcde-4d63-a0c3-f04048be82d1"
+					(reference "#PWR046")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 100.33 29.21 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "67efe357-e98b-4a3a-9f32-bd0bbef12e3e")
+		(property "Reference" "#FLG01"
+			(at 100.33 27.305 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "5V"
+			(at 100.33 24.13 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 100.33 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 100.33 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 100.33 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "75cc7371-2d37-47bc-9088-e02a3639711f")
+		)
+		(instances
+			(project "Guantes traductores"
+				(path "/00699b90-32f8-49a9-88ac-8ba611fc0511/45e9dd05-dcde-4d63-a0c3-f04048be82d1"
+					(reference "#FLG01")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 60.96 41.91 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "89d54b47-28db-431a-ba5a-ed73663c8f24")
+		(property "Reference" "#PWR043"
+			(at 60.96 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 64.77 43.688 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 60.96 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 60.96 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 60.96 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "780e1059-53e8-40b2-ac74-2d761cbcf12f")
+		)
+		(instances
+			(project "Guantes traductores"
+				(path "/00699b90-32f8-49a9-88ac-8ba611fc0511/45e9dd05-dcde-4d63-a0c3-f04048be82d1"
+					(reference "#PWR043")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 60.96 50.8 90)
 		(unit 1)
@@ -2768,6 +3614,84 @@
 			(project "Guantes traductores"
 				(path "/00699b90-32f8-49a9-88ac-8ba611fc0511/45e9dd05-dcde-4d63-a0c3-f04048be82d1"
 					(reference "R2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 81.28 69.85 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ba36ef09-b8d9-4b06-ad18-7e4ec78c82a2")
+		(property "Reference" "#PWR045"
+			(at 81.28 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 81.28 74.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 81.28 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 81.28 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 81.28 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "db41a550-c693-4a2e-a350-db33cd08cf01")
+		)
+		(instances
+			(project "Guantes traductores"
+				(path "/00699b90-32f8-49a9-88ac-8ba611fc0511/45e9dd05-dcde-4d63-a0c3-f04048be82d1"
+					(reference "#PWR045")
 					(unit 1)
 				)
 			)
@@ -3160,42 +4084,47 @@
 	(group "usbc"
 		(uuid "17be6bbb-da27-497c-b4f2-30f98142772b")
 		(lib_id "USB-C 16P:usbc")
-		(members "00c08014-d9a6-458d-a25f-47aee30f3706" "05e1108e-6ade-45b6-8ee5-93297f0809cb"
+		(members "00c08014-d9a6-458d-a25f-47aee30f3706" "02ce2ce6-5d9e-42ce-8576-68780f7f6913"
 			"091f30f1-b649-4f01-b896-58e05a611ba3" "094b194e-0616-4f11-b99c-011bcc3eb3d5"
 			"0d7bf8cc-763c-4d73-a79d-c008511989c4" "1030fe69-ed03-412a-a121-e00c15f2cbd9"
-			"11be32db-d326-4050-896b-7b42c8180973" "1525eefc-db0f-4128-b1fe-bcf595bb1ef8"
-			"15882700-4f3a-47ea-bb61-c99e0bf46c95" "1763a40e-1121-4ab1-a1e8-7f43c30ca1c7"
-			"1b906849-1e54-4e2a-93c0-fe6b986ff8b7" "221f80ae-7cc2-43bf-a861-1c55bf3d46d6"
-			"2303f457-5b0d-4715-9218-4f59bb6d9517" "27a712fc-486f-424f-8355-7e1d4657289e"
-			"2ed12085-8670-4206-8ce0-7281c614a2e6" "30cca68c-2bc3-4d30-bad8-ec9e12f7a6fb"
-			"3203af40-4d93-4104-aeb6-ea5d71acfc20" "3290ba86-78c4-4a8d-817e-235827d3934f"
-			"344a9889-ff90-4d72-8911-30b72404d577" "37e6e920-a9eb-41c7-bddb-50b4468872b1"
-			"3a6205b4-4fa7-4380-ae03-bc596793aef5" "3c3aef36-8bea-4f6b-95c6-503f2075dd7d"
-			"3f252131-6bd9-4ff6-a411-713a3237b121" "436ca890-da37-4828-810e-e321b920a213"
-			"445524ef-22d8-4682-9506-93e12dc5d05c" "4477a351-57aa-491d-8d6c-736a198c6920"
-			"473e8952-4e40-4254-ac3b-e3ebb1eb7488" "49b761ad-efe7-4956-8d0f-b70463705e0f"
+			"10979ec3-6ec7-4cd1-ae3e-eda9f712c406" "11be32db-d326-4050-896b-7b42c8180973"
+			"1525eefc-db0f-4128-b1fe-bcf595bb1ef8" "162ae147-5599-4557-91e2-b07e7ae40f37"
+			"1763a40e-1121-4ab1-a1e8-7f43c30ca1c7" "1b906849-1e54-4e2a-93c0-fe6b986ff8b7"
+			"221f80ae-7cc2-43bf-a861-1c55bf3d46d6" "2303f457-5b0d-4715-9218-4f59bb6d9517"
+			"27a712fc-486f-424f-8355-7e1d4657289e" "2ed12085-8670-4206-8ce0-7281c614a2e6"
+			"30cca68c-2bc3-4d30-bad8-ec9e12f7a6fb" "3203af40-4d93-4104-aeb6-ea5d71acfc20"
+			"3290ba86-78c4-4a8d-817e-235827d3934f" "344a9889-ff90-4d72-8911-30b72404d577"
+			"375777ba-e447-46ad-b8f5-f88b32cd1df2" "3a6205b4-4fa7-4380-ae03-bc596793aef5"
+			"3b5d3ed2-b5a5-4983-8b3a-c7f1d2ace9b1" "3c3aef36-8bea-4f6b-95c6-503f2075dd7d"
+			"3f252131-6bd9-4ff6-a411-713a3237b121" "3f7ed99c-f55b-4cf3-8643-e277a45beb0f"
+			"436ca890-da37-4828-810e-e321b920a213" "43e211d2-9014-4f8c-aef7-7b9fff603ee6"
+			"43f162f3-70db-437f-9dbb-b7e450cc92c7" "445524ef-22d8-4682-9506-93e12dc5d05c"
+			"4477a351-57aa-491d-8d6c-736a198c6920" "473e8952-4e40-4254-ac3b-e3ebb1eb7488"
 			"4a88224e-6035-4cf6-a1db-98d06102f7e5" "4ad88f33-d888-4d58-995a-0c7a34aa7d2e"
-			"509ae6c8-c5fa-45e1-8cda-060c6fe34e23" "59e789a4-91ff-4c7e-8649-71198220f09d"
+			"509ae6c8-c5fa-45e1-8cda-060c6fe34e23" "5365cc7d-3bb7-4734-830b-1a39b06db6ca"
+			"59e789a4-91ff-4c7e-8649-71198220f09d" "5b2d4342-3dad-4c9d-bfb5-1ae1cf40430b"
 			"61a3087e-9c49-4b35-92f2-ae248975b7c5" "62cee386-d17a-4dbf-89bd-f06b432b3be5"
-			"65c23f67-86f6-48ce-aa67-b87304f99b1f" "68907e41-b0ae-400c-ad2a-9451cc251a9e"
+			"65c23f67-86f6-48ce-aa67-b87304f99b1f" "67e96f74-e29a-45da-a8b0-7b3a48ace131"
+			"67efe357-e98b-4a3a-9f32-bd0bbef12e3e" "68907e41-b0ae-400c-ad2a-9451cc251a9e"
 			"6d927956-524f-449a-ae8e-4951c876c20d" "6ed9fd14-6ce1-439a-9ce9-44ac69dc9a7f"
-			"74c5e5b4-e05f-4936-9c97-fa54655c51ea" "79d9da80-8c88-4743-bbdd-624acd2410c4"
-			"7fbce7fe-2f60-4bad-9b97-55a881776bb6" "8adb6486-138e-463b-9838-3cd0f97a5a7e"
-			"90f1a838-8931-4f45-9ed6-4145c5eb2e4b" "9438ae25-aef3-487b-a5e8-90fffa361f45"
-			"9571156f-28b0-4495-8c8a-9684169dcb68" "9636a53e-0a5b-4c3e-98f4-ae2f3ae54ac5"
+			"74c5e5b4-e05f-4936-9c97-fa54655c51ea" "75cbf265-b826-4483-905e-86179b96fd94"
+			"79d9da80-8c88-4743-bbdd-624acd2410c4" "7fbce7fe-2f60-4bad-9b97-55a881776bb6"
+			"89d54b47-28db-431a-ba5a-ed73663c8f24" "8adb6486-138e-463b-9838-3cd0f97a5a7e"
+			"9438ae25-aef3-487b-a5e8-90fffa361f45" "9571156f-28b0-4495-8c8a-9684169dcb68"
+			"9636a53e-0a5b-4c3e-98f4-ae2f3ae54ac5" "96691142-9990-4839-9cfb-83c7afbeb916"
 			"9961d2d8-f630-4466-908d-aab376453fa5" "99c26d6b-994f-4655-93f1-bfa20f8024db"
 			"9fe41573-cdfd-46cd-a344-9fc8531ad08b" "a8674822-2f4e-47f8-b6f4-8acc739d9542"
-			"a96ca153-16cd-4771-ac73-e720ee9d03d5" "aea383ec-6d64-47e3-beae-2ddc349bc6ec"
-			"b09c4653-8a5a-4dfa-b154-7fecc6a090ac" "b4b3fa11-21dd-4241-a023-972b3d3dacd2"
+			"aea383ec-6d64-47e3-beae-2ddc349bc6ec" "b09c4653-8a5a-4dfa-b154-7fecc6a090ac"
+			"b4b3fa11-21dd-4241-a023-972b3d3dacd2" "ba36ef09-b8d9-4b06-ad18-7e4ec78c82a2"
 			"bdfa1c38-2fc2-4959-b226-a48f75ecc2a3" "c564413e-af5e-4c2a-88e3-9fe8514cf945"
 			"c67730c6-54ae-4ea0-97c4-fbea04f797c6" "c7860849-e9fe-4652-a87b-f522b74d72aa"
-			"cbd7d602-d38a-4ead-b983-13739a88d44f" "cf61183a-bf4f-45a8-ae85-f06501b4b209"
-			"d3d462ce-fa31-4782-b7b1-a392952e4759" "d5110076-188a-4c6e-a2d1-9a975682ce1c"
-			"d5a75964-896c-4219-85b0-d21bf6ecae49" "dd10a929-d81b-4394-b618-8af2c02047d1"
-			"df199ef3-f181-493c-8de3-50fcda1d4dd9" "e45be571-5de6-4a27-bd2e-a96d9663f0e6"
-			"ef51a9de-38ff-40cb-a8bc-09dbd12d645e" "f1dbf3f1-86a6-4574-adf7-cccbb52d29af"
-			"f2194696-8fdc-44d7-be2e-e8bb02866fc7" "f5d8c6ce-b692-4a95-bb46-83ac27d60f3f"
-			"f860e1f4-1afd-4bb1-bde6-86d9a41d204d" "fc3a355e-a0ba-4424-a118-76e623ba2300"
+			"cbd7d602-d38a-4ead-b983-13739a88d44f" "cdddb921-bab6-456c-a3b5-c1399d4b038c"
+			"cf61183a-bf4f-45a8-ae85-f06501b4b209" "d3d462ce-fa31-4782-b7b1-a392952e4759"
+			"d5110076-188a-4c6e-a2d1-9a975682ce1c" "d5a75964-896c-4219-85b0-d21bf6ecae49"
+			"d9607534-f0e2-4b01-94d4-3dfd32fc627c" "df199ef3-f181-493c-8de3-50fcda1d4dd9"
+			"e45be571-5de6-4a27-bd2e-a96d9663f0e6" "ef51a9de-38ff-40cb-a8bc-09dbd12d645e"
+			"f1dbf3f1-86a6-4574-adf7-cccbb52d29af" "f2194696-8fdc-44d7-be2e-e8bb02866fc7"
+			"f5d8c6ce-b692-4a95-bb46-83ac27d60f3f" "f860e1f4-1afd-4bb1-bde6-86d9a41d204d"
 		)
 	)
 )
